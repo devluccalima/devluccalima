@@ -91,21 +91,3 @@ Me chamo Lucca Lima, tenho 20 anos e sou natural de Valparaiso de Goiás. Atualm
 
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<p>
-    <img
-        align="left" 
-        alt="GitHub Stats" 
-        height="200" 
-        src="https://github-readme-stats.vercel.app/api?username=devluccalima&show_icons=true&theme=tokyonight" 
-    />
-    <img
-            align="left" 
-            alt="GitHub Stats" 
-            height="210" 
-            style="padding-left: 10px;"
-            src="https://github-readme-stats.vercel.app/api/top-langs/?username=devluccalima&layout=compact&langs_count=5&theme=tokyonight" 
-    />
-</p>
